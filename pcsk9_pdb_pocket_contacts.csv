@@ -1,0 +1,177 @@
+pdb_id,modality,ligand_label,pcsk9_chain,resseq,resname,domain,min_heavy_dist_A,closest_ligand_atom,polar_contact_le3_5A,min_polar_dist_A
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,498,GLU,CHRD_M1,4.45,A1IYR:C13,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,559,LEU,CHRD_M2,3.638,A1IYR:F1,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,562,CYS,CHRD_M2,3.534,A1IYR:N31,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,563,SER,CHRD_M2,4.158,A1IYR:C12,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,564,SER,CHRD_M2,3.697,A1IYR:C14,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,566,TRP,CHRD_M2,3.833,A1IYR:C22,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,571,LEU,CHRD_M2,3.629,A1IYR:C25,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,587,GLN,CHRD_M2,3.37,A1IYR:C2,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,588,CYS,CHRD_M2,3.602,A1IYR:N7,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,589,VAL,CHRD_M2,2.787,A1IYR:N9,True,2.787
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,590,GLY,CHRD_M2,4.483,A1IYR:C16,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,591,HIS,CHRD_M2,3.282,A1IYR:O30,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,596,ILE,CHRD_M2,3.964,A1IYR:N9,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,610,VAL,CHRD_M3,3.498,A1IYR:F3,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,636,SER,CHRD_M3,2.814,A1IYR:N31,True,2.814
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,637,ALA,CHRD_M3,2.733,A1IYR:N17,True,2.733
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,638,LEU,CHRD_M3,3.557,A1IYR:C19,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,639,PRO,CHRD_M3,3.747,A1IYR:C16,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,640,GLY,CHRD_M3,2.815,A1IYR:O30,True,2.815
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,641,THR,CHRD_M3,3.335,A1IYR:C29,True,3.359
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,642,SER,CHRD_M3,3.779,A1IYR:C27,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,675,VAL,CHRD_M3,3.567,A1IYR:O4,False,
+9HZ3,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR)",B,677,ILE,CHRD_M3,3.367,A1IYR:F1,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,498,GLU,CHRD_M1,4.455,A1JSM:C1,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,562,CYS,CHRD_M2,3.092,A1JSM:C8,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,563,SER,CHRD_M2,4.262,A1JSM:C1,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,564,SER,CHRD_M2,3.76,A1JSM:C1,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,587,GLN,CHRD_M2,3.369,A1JSM:C10,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,588,CYS,CHRD_M2,3.687,A1JSM:N11,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,589,VAL,CHRD_M2,2.756,A1JSM:N5,True,2.756
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,590,GLY,CHRD_M2,4.125,A1JSM:C3,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,596,ILE,CHRD_M2,3.966,A1JSM:C2,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,636,SER,CHRD_M3,2.835,A1JSM:N7,True,2.835
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,637,ALA,CHRD_M3,3.455,A1JSM:C3,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,638,LEU,CHRD_M3,4.219,A1JSM:N11,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,639,PRO,CHRD_M3,3.709,A1JSM:C3,False,
+9SZY,CTD_Fragment_Seed,CTD Fragment Seed (A1JSM),B,675,VAL,CHRD_M3,3.549,A1JSM:C8,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,498,GLU,CHRD_M1,4.329,A1IYR:C13,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,559,LEU,CHRD_M2,3.548,A1IYR:F1,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,562,CYS,CHRD_M2,3.442,A1IYR:N7,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,563,SER,CHRD_M2,4.325,A1IYR:C13,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,564,SER,CHRD_M2,3.617,A1IYR:C13,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,566,TRP,CHRD_M2,4.27,A1IYR:N23,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,571,LEU,CHRD_M2,3.758,A1IYR:C27,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,572,GLY,CHRD_M2,4.214,A1IYR:C28,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,581,PRO,CHRD_M2,4.068,A1IYR:O4,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,587,GLN,CHRD_M2,3.56,A1IYR:O4,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,588,CYS,CHRD_M2,3.515,A1IYR:C32,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,589,VAL,CHRD_M2,2.558,A1IYR:N9,True,2.558
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,590,GLY,CHRD_M2,4.442,A1IYR:C16,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,591,HIS,CHRD_M2,3.194,A1IYR:O30,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,596,ILE,CHRD_M2,4.026,A1IYR:N9,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,610,VAL,CHRD_M3,3.05,A1IYR:F3,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,636,SER,CHRD_M3,3.014,A1IYR:N7,True,3.014
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,637,ALA,CHRD_M3,2.733,A1IYR:N17,True,2.733
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,638,LEU,CHRD_M3,3.732,A1IYR:C8,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,639,PRO,CHRD_M3,3.457,A1IYR:O30,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,640,GLY,CHRD_M3,2.758,A1IYR:O30,True,2.758
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,641,THR,CHRD_M3,3.143,A1IYR:N24,True,3.143
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,642,SER,CHRD_M3,3.651,A1IYR:C27,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,675,VAL,CHRD_M3,2.698,A1IYR:F3,False,
+37HF,Oral_SmallMol_CTD,"AZD0780 (Laroprovstat, A1IYR, DeepOrigin)",B,677,ILE,CHRD_M3,3.515,A1IYR:F3,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,153,SER,Catalytic,3.371,A1C8P:C27,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,154,ILE,Catalytic,3.78,A1C8P:C39,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,155,PRO,Catalytic,3.476,0A1:OH,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,238,ASP,Catalytic,3.155,0A1:OH,True,3.155
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,239,ALA,Catalytic,3.938,0A1:CE2,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,367,ASP,Catalytic,3.81,ALA:CB,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,369,ILE,Catalytic,3.488,FTR:F,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,372,SER,Catalytic,3.401,A1CHA:CE2,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,374,ASP,Catalytic,3.395,A1CHA:CE2,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,375,CYS,Catalytic,3.858,PRO:O,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,377,THR,Catalytic,2.754,PRO:O,True,2.754
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,378,CYS,Catalytic,3.328,FTR:O,False,
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,379,PHE,Catalytic,2.908,FTR:N,True,2.908
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,380,VAL,Catalytic,3.107,FTR:F,True,3.428
+10SB,Oral_Macrocycle_Catalytic,Enlicitide-Series Cyclic Peptide 21 (Chain D),B,381,SER,Catalytic,2.942,2RA:N,True,2.942
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,153,SER,Catalytic,3.461,Z9J:C2,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,154,ILE,Catalytic,3.56,Z9J:C3,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,155,PRO,Catalytic,3.286,0A1:OH,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,238,ASP,Catalytic,3.338,0A1:OH,True,3.338
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,239,ALA,Catalytic,3.975,0A1:CE1,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,367,ASP,Catalytic,3.919,ALA:CB,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,369,ILE,Catalytic,3.556,FTR:F,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,372,SER,Catalytic,3.482,APD:CE1,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,374,ASP,Catalytic,3.545,APD:CE1,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,375,CYS,Catalytic,3.868,GLN:O,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,377,THR,Catalytic,2.848,GLN:O,True,2.848
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,378,CYS,Catalytic,3.304,FTR:O,False,
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,379,PHE,Catalytic,2.888,FTR:N,True,2.888
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,380,VAL,Catalytic,2.977,FTR:F,True,3.425
+6XIE,Macrocycle_Catalytic,Merck Cyclic Peptide 77 (Chain I),B,381,SER,Catalytic,2.958,DAL:N,True,2.958
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),A,72,TRP,Prodomain,3.805,PHE:CE2,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),A,150,PHE,Prodomain,3.448,PHE:CD2,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),A,151,ALA,Prodomain,2.921,PHE:N,True,2.921
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),A,152,GLN,Prodomain,3.167,THR:CG2,True,3.206
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,222,LYS,Catalytic,3.83,THR:CG2,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,225,SER,Catalytic,3.578,THR:OG1,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,226,HIS,Catalytic,3.997,THR:O,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,317,ASN,Catalytic,3.117,PHE:O,True,3.117
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,318,PHE,Catalytic,3.842,PHE:CE2,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,338,ALA,Catalytic,4.163,YC3:C18,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,346,VAL,Catalytic,3.4,YC3:C17,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,348,LEU,Catalytic,3.758,MN1:C6,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,351,LEU,Catalytic,3.391,MAA:O,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,352,GLY,Catalytic,3.479,YC3:C20,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,353,THR,Catalytic,3.715,YC3:C19,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,365,GLY,Catalytic,3.856,YC3:C17,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,366,GLU,Catalytic,3.84,YBX:C8,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,367,ASP,Catalytic,3.569,YBX:S1,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,381,SER,Catalytic,3.746,YBX:O1,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,382,GLN,Catalytic,3.33,YBX:O1,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,383,SER,Catalytic,2.726,YBX:O1,True,2.726
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,384,GLY,Catalytic,3.229,YC3:C18,False,
+8FVL,Macrocycle_Catalytic,Macrocyclic Peptide Inhibitor (Chain L),B,385,THR,Catalytic,3.853,YC3:C18,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,153,SER,Catalytic,3.108,ASP:CB,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,154,ILE,Catalytic,3.886,LEU:O,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,155,PRO,Catalytic,3.647,LEU:O,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,194,ARG,Catalytic,2.953,ASP:OD2,True,2.953
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,238,ASP,Catalytic,2.882,ASN:ND2,True,2.882
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,239,ALA,Catalytic,4.054,LEU:CD2,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,369,ILE,Catalytic,3.591,ASN:N,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,372,SER,Catalytic,3.771,VAL:CG2,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,374,ASP,Catalytic,3.439,VAL:CG2,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,375,CYS,Catalytic,3.467,ASN:OD1,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,377,THR,Catalytic,2.543,ASN:OD1,True,2.543
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,378,CYS,Catalytic,3.27,CYS:O,False,
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,379,PHE,Catalytic,2.75,CYS:O,True,2.75
+3BPS,Physiological_LDLR,LDLR EGF-A Domain (Chain E),A,380,VAL,Catalytic,3.435,HIS:O,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),A,72,TRP,Prodomain,3.028,ALA:O,True,3.028
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),A,150,PHE,Prodomain,3.351,TRP:O,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),A,151,ALA,Prodomain,3.469,TRP:CD1,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),A,152,GLN,Prodomain,4.401,TRP:NE1,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,214,THR,Catalytic,3.746,SER:OG,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,215,ARG,Catalytic,2.799,TYR:OH,True,2.799
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,216,PHE,Catalytic,3.533,SER:O,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,217,HIS,Catalytic,4.047,ILE:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,220,ALA,Catalytic,3.458,SER:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,221,SER,Catalytic,3.316,SER:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,222,LYS,Catalytic,3.034,SER:O,True,3.034
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,225,SER,Catalytic,4.028,SER:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,226,HIS,Catalytic,4.229,TRP:CZ2,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,255,CYS,Catalytic,3.057,SER:OG,True,3.057
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,256,GLN,Catalytic,2.711,TYR:OH,True,2.711
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,257,GLY,Catalytic,3.519,TRP:CE3,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,258,LYS,Catalytic,3.788,SER:OG,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,317,ASN,Catalytic,3.391,PHE:CE1,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,318,PHE,Catalytic,3.95,ALA:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,347,THR,Catalytic,4.462,TYR:OH,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,348,LEU,Catalytic,3.586,PHE:CZ,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,349,GLY,Catalytic,3.119,TYR:OH,True,3.119
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,350,THR,Catalytic,2.658,ASP:OD1,True,2.658
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,351,LEU,Catalytic,3.633,TYR:CD1,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,367,ASP,Catalytic,3.724,THR:OG1,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,374,ASP,Catalytic,4.364,ALA:CB,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,380,VAL,Catalytic,2.951,SER:OG,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,381,SER,Catalytic,3.103,THR:CG2,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,382,GLN,Catalytic,3.382,SER:OG,False,
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,383,SER,Catalytic,2.715,TYR:OH,True,2.715
+3H42,Biologic_mAb_Fab,LDLR-Competitive mAb Fab (Chains H+L),B,384,GLY,Catalytic,3.844,TYR:OH,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,153,SER,Catalytic,2.683,THR:OG1,True,2.683
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,154,ILE,Catalytic,4.052,TYR:OH,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,155,PRO,Catalytic,3.609,TYR:OH,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,194,ARG,Catalytic,2.941,TYR:CZ,True,2.946
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,195,GLU,Catalytic,3.513,PRO:CB,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,197,GLU,Catalytic,2.775,TYR:OH,True,2.775
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,237,ARG,Catalytic,2.974,SER:O,True,2.974
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,238,ASP,Catalytic,2.596,LEU:N,True,2.596
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,239,ALA,Catalytic,4.392,LEU:CD1,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,369,ILE,Catalytic,3.641,TYR:OH,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,374,ASP,Catalytic,3.368,SER:OG,True,3.368
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,375,CYS,Catalytic,3.565,TYR:CD1,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,377,THR,Catalytic,2.75,ARG:O,True,2.75
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,378,CYS,Catalytic,3.786,SER:CB,False,
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,379,PHE,Catalytic,3.356,PRO:O,True,3.466
+3SQO,Biologic_mAb_Fab,J16 Anti-PCSK9 mAb Fab (Chains H+L),A,381,SER,Catalytic,3.589,TYR:OH,False,

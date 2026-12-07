@@ -1,0 +1,27 @@
+record_type,metric_or_pt,n_cases,pct_of_cohort,median_days,n_pre_jul16_event_dt,labeled_lipfendra_sec6_hefh,audit_note
+Cohort_Summary,Total_PS_Cases,41,100.0,,13.0,NA,Receipt months (2026-08: 10; 2026-09: 31); post-approval first-quarter descriptive snapshot (no inferential disproportionality)
+Cohort_Summary,Pre_Jul16_2026_Event_Date,13,31.7,,13.0,NA,"All 13 coded as 20260101 (year-only/imputed placeholder or pre-approval event date); post-Jul-16=20, missing=8"
+Cohort_Summary,US_Reporter_Country,41,100.0,,,NA,US reporter 41/41 (100.0%) vs US occurrence 36/41 (87.8%; 5 blank OCCR_COUNTRY)
+Cohort_Summary,US_Occurrence_Country,36,87.8,,,NA,5 reports have blank OCCR_COUNTRY
+Cohort_Summary,HCP_Reporter_MD_PH_HP,16,39.0,,,NA,HCP-submitted (MD/PH/HP) 16/41 (39.0%)
+Cohort_Summary,THER_Start_to_Stop_Median_Days,12,29.3,0.5,,NA,"Median 0.5 days (IQR 0.0-6.0, coverage 12/41 = 29.3%) reflects launch-window right-censoring"
+Cohort_Summary,THER_Start_to_INIT_FDA_DT_Median_Days,8,19.5,19.5,,NA,Median 19.5 days (coverage 8/41 = 19.5%)
+Safety_Cluster,Injection-Site Cluster [Composite],0,0.0,,0.0,False,Oral tablet administration; 0 injection-site adverse events reported
+MedDRA_PT_ge2,DIARRHOEA,7,17.1,,2.0,True,"Labeled in LIPFENDRA Sec 6 Trial 2 (CORALreef HeFH n=303: 7% vs 2% placebo); Trial 1 (CORALreef Lipids n=2,904) overall AEs similar to placebo"
+MedDRA_PT_ge2,DIZZINESS,5,12.2,,1.0,True,Labeled in LIPFENDRA Sec 6 Trial 2 (CORALreef HeFH n=303: 9% vs 4% placebo)
+MedDRA_PT_ge2,HEADACHE,5,12.2,,0.0,False,"Frequent spontaneous PT; NOT listed in LIPFENDRA Oct 30, 2026 Sec 6 label"
+MedDRA_PT_ge2,NAUSEA,5,12.2,,2.0,False,"Frequent spontaneous PT; NOT listed in LIPFENDRA Oct 30, 2026 Sec 6 label"
+MedDRA_PT_ge2,FATIGUE,3,7.3,,1.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,FEELING ABNORMAL,3,7.3,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION,3,7.3,,1.0,False,1/3 had pre-Jul-16 (20260101) event_dt; MedDRA PT does not specify fasting vs dosing timing; hypothesis-generating only
+MedDRA_PT_ge2,MYALGIA,3,7.3,,1.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,NO ADVERSE EVENT,3,7.3,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,PAIN IN EXTREMITY,3,7.3,,1.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,BLADDER PAIN,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,CEREBROVASCULAR ACCIDENT,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,DYSPEPSIA,2,4.9,,1.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,ILL-DEFINED DISORDER,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,INFLUENZA LIKE ILLNESS,2,4.9,,1.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,MALAISE,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,PRODUCT DOSE OMISSION ISSUE,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window
+MedDRA_PT_ge2,URINARY RETENTION,2,4.9,,0.0,False,Unlabeled spontaneous PT in first-quarter launch window

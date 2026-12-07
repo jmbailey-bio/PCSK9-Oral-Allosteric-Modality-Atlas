@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, data tables, or preprint, please cite it as below."
+title: "Orthogonal C-Terminal Domain Allosteric vs. Catalytic-Domain Oral PCSK9 Inhibition: Multi-Modal Structural Ablation, Six-Cohort Dual-Tissue Transcriptomics, 2026 FDA Label & Official FAERS Pharmacovigilance, and Exit-Vector Analog Design"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+doi: "10.5281/zenodo.24921866"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/PCSK9-Oral-Allosteric-Modality-Atlas"
+keywords:
+  - PCSK9
+  - laroprovstat
+  - AZD0780
+  - enlicitide
+  - inclisiran
+  - evolocumab
+  - allosteric inhibition
+  - FAERS pharmacovigilance
+  - Shrake-Rupley SASA
+  - cardiovascular pharmacology

@@ -1,0 +1,8 @@
+level,arm,n_cases,raw_demo_rows,delete_unique_caseids,delete_matched_demo_caseids,delete_removed_demo_rows,pct_female,median_age_yr,pct_age_missing,pct_hcp,pct_us_occr,pct_us_rep,pct_nonus_iso2_rep,pct_eu_supranational_rep,pct_nonus_total_rep,pct_unk_rep,pct_invalid_rep,pct_statin_coreported,pct_ezetimibe_coreported,n_seq_hyperchol_only,n_seq_ascvd,pct_hospitalized,pct_death
+Global_FAERS_2025Q3_2026Q3,ALL_FAERS_SURVIVING,1899130,2064887.0,24011.0,5541.0,6015.0,,,,,,,,,,,,,,,,,
+Primary_Suspect_Exclusive,INCLISIRAN,3308,,,,,51.3,69.0,49.7,41.0,59.5,61.8,25.5,12.8,38.2,0.0,0.0,9.0,7.1,1108.0,81.0,13.3,5.6
+Primary_Suspect_Exclusive,EVOLOCUMAB,12086,,,,,57.0,71.0,41.8,17.4,82.5,85.4,12.0,2.6,14.6,0.0,0.0,3.6,2.7,3259.0,508.0,11.9,3.0
+Primary_Suspect_Exclusive,ALIROCUMAB,1911,,,,,34.5,72.0,51.9,13.8,81.6,83.9,7.3,1.8,9.2,7.0,0.0,6.0,5.8,1318.0,49.0,9.6,1.5
+Primary_Suspect_Exclusive,BEMPEDOIC,538,,,,,34.9,68.0,60.2,53.3,34.6,38.1,35.5,26.2,61.7,0.2,0.0,14.1,51.1,201.0,8.0,10.0,0.6
+Primary_Suspect_Exclusive,ENLICITIDE,41,,,,,51.2,62.0,34.1,39.0,87.8,100.0,0.0,0.0,0.0,0.0,0.0,4.9,2.4,20.0,1.0,7.3,0.0
+Primary_Suspect_Pooled_mAb,PCSK9_MAB_POOLED,13997,,,,,54.0,71.0,43.2,16.9,82.3,85.2,11.3,2.5,13.9,1.0,0.0,4.0,3.1,4577.0,557.0,11.6,2.8
