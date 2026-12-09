@@ -1,5 +1,7 @@
 # PCSK9 Oral Allosteric vs. Catalytic-Domain Modality Atlas
 
+Not yet passed internal AI review.
+
 **Orthogonal C-Terminal Domain Allosteric vs. Catalytic-Domain Oral PCSK9 Inhibition: Multi-Modal Structural Ablation, Six-Cohort Dual-Tissue Transcriptomics, 2026 FDA Label & Official FAERS Pharmacovigilance, and Exit-Vector Analog Design**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921866.svg)](https://doi.org/10.5281/zenodo.24921866)
