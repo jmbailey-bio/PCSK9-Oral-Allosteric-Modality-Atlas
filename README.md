@@ -31,7 +31,7 @@ Not yet passed internal AI review.
 
 ---
 
-## Reproducible Pipeline
+## Pipeline
 
 ```bash
 python3 -m venv .cache/venv
